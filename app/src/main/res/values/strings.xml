@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Floating Mute</string>
+    <string name="channel_name">Mute button</string>
+    <string name="notif_title">Mute button</string>
+    <string name="notif_text">Tap the floating button to mute or unmute</string>
+    <string name="cd_muted">Muted. Tap to unmute</string>
+    <string name="cd_unmuted">Unmuted. Tap to mute</string>
+    <string name="action_remove">Remove button</string>
+</resources>
